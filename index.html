@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE AMBER — Bar & Grill</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#home">THE <span>AMBER</span></a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="nav" id="nav">
+    <a href="#about">О ресторане</a>
+    <a href="#menu">Меню</a>
+    <a href="#gallery">Официальное меню</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <a class="header-phone" href="tel:+73422074647">+7 (342) 207-46-47</a>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">BAR • GRILL • STEAKHOUSE</p>
+      <h1>Вкус, который<br><span>запоминается</span></h1>
+      <p class="hero-description">
+        Стейки из мраморной говядины, авторские бургеры
+        и блюда на открытом огне.
+      </p>
+      <a href="#menu" class="gold-button">Открыть меню</a>
+    </div>
+    <div class="hero-bottom">
+      <span>ПЕРМЬ</span>
+      <span>КОМПРОС, 47</span>
+      <span>EST. 2019</span>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="about-image">
+      <div class="image-label">THE AMBER EXPERIENCE</div>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">О НАС</p>
+      <h2>Больше, чем<br><span>просто ресторан</span></h2>
+      <p>
+        THE AMBER — место, где встречаются культура гриля,
+        качественные продукты и современная гастрономия.
+        Главный акцент кухни — стейки из мраморной говядины
+        Black Angus, приготовленные на угольном гриле.
+      </p>
+      <p>
+        В меню также представлены авторские бургеры,
+        блюда из морепродуктов, закуски, паста и десерты.
+      </p>
+      <a href="#contacts" class="text-link">Найти ресторан <span>↗</span></a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <span class="feature-number">01</span>
+      <h3>Black Angus</h3>
+      <p>Мраморная говядина и премиальные стейки.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-number">02</span>
+      <h3>Open Grill</h3>
+      <p>Приготовление на открытом огне.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-number">03</span>
+      <h3>Авторская кухня</h3>
+      <p>Бургеры, морепродукты и оригинальные сочетания.</p>
+    </div>
+  </section>
+
+  <section class="menu-section section" id="menu">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">ВЫБЕРИТЕ СВОЁ</p>
+        <h2>Меню <span>ресторана</span></h2>
+      </div>
+      <p class="heading-note">
+        Позиции и цены взяты из опубликованного меню ресторана.
+      </p>
+    </div>
+
+    <div class="menu-controls">
+      <input type="search" id="searchInput" placeholder="Поиск блюда...">
+      <div class="category-buttons" id="categoryButtons">
+        <button class="category-button active" data-category="Все">Все</button>
+        <button class="category-button" data-category="Бургеры">Бургеры</button>
+        <button class="category-button" data-category="Стейки">Стейки</button>
+        <button class="category-button" data-category="Закуски">Закуски</button>
+        <button class="category-button" data-category="Салаты">Салаты</button>
+        <button class="category-button" data-category="Супы">Супы</button>
+        <button class="category-button" data-category="Горячее">Горячее</button>
+        <button class="category-button" data-category="Паста">Паста</button>
+        <button class="category-button" data-category="Десерты">Десерты</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+    <p class="no-results" id="noResults">Ничего не найдено. Попробуйте другой запрос.</p>
+
+    <p class="menu-disclaimer">
+      Информация и цены приведены по опубликованному меню.
+      Ресторан предупреждает, что ассортимент и стоимость могут меняться.
+    </p>
+  </section>
+
+  <section class="official-menu section" id="gallery">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">ИСТОЧНИК</p>
+        <h2>Официальное <span>меню</span></h2>
+      </div>
+      <a class="text-link" href="https://doc.theamber.bar/pdf-viewer/menu-2" target="_blank">
+        Открыть оригинал ↗
+      </a>
+    </div>
+
+    <p class="gallery-description">
+      Ниже — страницы оригинального меню с официального сайта THE AMBER.
+      Нажмите на изображение, чтобы открыть его в полном размере.
+    </p>
+
+    <div class="official-gallery">
+      <a href="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_1.png?v=1795771635" target="_blank">
+        <img src="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_1.png?v=1795771635" alt="Официальное меню — закуски">
+        <span>Закуски и снеки</span>
+      </a>
+
+      <a href="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_2.png?v=1795771635" target="_blank">
+        <img src="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_2.png?v=1795771635" alt="Официальное меню — салаты и супы">
+        <span>Салаты и супы</span>
+      </a>
+
+      <a href="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_3.png?v=1795771635" target="_blank">
+        <img src="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_3.png?v=1795771635" alt="Официальное меню — стейки и гриль">
+        <span>Стейки и гриль</span>
+      </a>
+
+      <a href="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_4.png?v=1795771635" target="_blank">
+        <img src="https://doc.theamber.bar/pdf-viewer/images/menu-2_out_4.png?v=1795771635" alt="Официальное меню — бургеры и паста">
+        <span>Бургеры и паста</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="check-section">
+    <div>
+      <p class="eyebrow">ВАШ ВЕЧЕР В THE AMBER</p>
+      <h2>Время наслаждаться<br><span>вкусом</span></h2>
+    </div>
+    <div class="check-info">
+      <p>Средний чек на человека</p>
+      <strong>1 000–3 000 ₽</strong>
+      <span>Ориентировочная оценка, не официальная цена.</span>
+    </div>
+  </section>
+
+  <section class="contacts section" id="contacts">
+    <div class="contacts-text">
+      <p class="eyebrow">БУДЕМ РАДЫ ВАС ВИДЕТЬ</p>
+      <h2>Найдите<br><span>нас</span></h2>
+
+      <div class="contact-item">
+        <span>АДРЕС</span>
+        <p>Пермь, Комсомольский проспект, 47</p>
+      </div>
+
+      <div class="contact-item">
+        <span>ТЕЛЕФОН</span>
+        <p><a href="tel:+73422074647">+7 (342) 207-46-47</a></p>
+      </div>
+
+      <div class="contact-item">
+        <span>САЙТ</span>
+        <p><a href="https://theamber.bar/" target="_blank">theamber.bar ↗</a></p>
+      </div>
+
+      <a class="gold-button" href="https://2gis.ru/perm/search/Комсомольский%20проспект%2047" target="_blank">
+        Построить маршрут
+      </a>
+    </div>
+
+    <div class="contact-map">
+      <div class="map-card">
+        <span class="map-pin">✦</span>
+        <h3>THE AMBER</h3>
+        <p>Комсомольский проспект, 47</p>
+        <a href="https://2gis.ru/perm/search/Комсомольский%20проспект%2047" target="_blank">
+          Открыть карту ↗
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#home">THE <span>AMBER</span></a>
+  <p>BAR • GRILL • STEAKHOUSE</p>
+  <span>Учебный проект. Неофициальный сайт.</span>
+</footer>
+
+<script>
+const dishes = [
+  {name:"АМБЕР Бургер",category:"Бургеры",price:745,weight:"370 г",description:"Котлета из мраморной говядины, чеддер, овощи, IPA-джем, соусы Ранч и BBQ."},
+  {name:"АМБЕР Бургер 3XL",category:"Бургеры",price:1395,weight:"900 г",description:"Фирменный бургер ресторана в формате оверсайз."},
+  {name:"НЛО-бургер",category:"Бургеры",price:595,weight:"210/60/45 г",description:"Рваная свинина, коул слоу, картофель фри и соус чеддер."},
+  {name:"Чикен бургер",category:"Бургеры",price:595,weight:"310 г",description:"Бедро цыплёнка, луковые кольца, овощи, чеддер и соус Цезарь."},
+  {name:"Мексиканский бургер",category:"Бургеры",price:745,weight:"350 г",description:"Томатная тортилья, говяжья котлета, пико-де-гайо и халапеньо."},
+  {name:"Jack Daniels бургер",category:"Бургеры",price:745,weight:"360 г",description:"Говяжья котлета, бекон, крем-чиз, овощи и соус Jack Daniels."},
+  {name:"Краб Кейк бургер",category:"Бургеры",price:895,weight:"350 г",description:"Котлета из краба, лосося и креветок, томаты, гуакамоле и ананас."},
+  {name:"Сёрф-н-тёрф бургер",category:"Бургеры",price:895,weight:"330 г",description:"Креветки, говяжья котлета, чеддер, гуакамоле и луковый мармелад."},
+
+  {name:"Рибай PRIME / CHOICE",category:"Стейки",price:"1345 / 995",weight:"100 г",description:"Толстый край мраморной говядины."},
+  {name:"Нью-Йорк PRIME / CHOICE",category:"Стейки",price:"945 / 795",weight:"100 г",description:"Тонкий край — стриплойн."},
+  {name:"Мачете",category:"Стейки",price:845,weight:"100 г",description:"Альтернативный стейк из брюшной части — диафрагмы."},
+  {name:"Денвер",category:"Стейки",price:795,weight:"100 г",description:"Стейк из шейного отруба."},
+  {name:"Три-тип",category:"Стейки",price:645,weight:"100 г",description:"Стейк из тазобедренной части."},
+  {name:"Ти-бон / Портерхаус PRIME",category:"Стейки",price:1395,weight:"100 г",description:"Стейк на Т-образной косточке."},
+
+  {name:"Тартар из тунца",category:"Закуски",price:695,weight:"160 г",description:"С авокадо и креветочными чипсами."},
+  {name:"Тартар из говяжьей вырезки",category:"Закуски",price:895,weight:"170 г",description:"С ремесленным ржаным хлебом с семечками."},
+  {name:"Фиш-н-чипс",category:"Закуски",price:645,weight:"290 г",description:"Филе белой рыбы в панировке, картофель фри и соус 1000 островов."},
+  {name:"Чик-н-чипс",category:"Закуски",price:595,weight:"300 г",description:"Куриное бедро в панировке, картофель фри и соусы."},
+  {name:"Куриные крылья BBQ",category:"Закуски",price:575,weight:"250/50 г",description:"С соусом барбекю."},
+  {name:"Жареные креветки",category:"Закуски",price:695,weight:"185 г",description:"С хрустящими баклажанами, крем-чизом и устрично-чили соусом."},
+
+  {name:"Цезарь с куриным бедром",category:"Салаты",price:565,weight:"210 г",description:"Классический салат с куриным бедром."},
+  {name:"Цезарь с брискетом",category:"Салаты",price:655,weight:"210 г",description:"Цезарь с копчёной говяжьей грудинкой."},
+  {name:"Цезарь с креветками",category:"Салаты",price:645,weight:"200 г",description:"Цезарь с креветками."},
+  {name:"Фермерский салат",category:"Салаты",price:595,weight:"280 г",description:"Свиная шея, огурцы, томаты черри, беби-картофель и яйцо."},
+  {name:"Салат с лососем",category:"Салаты",price:725,weight:"210 г",description:"Лосось слабой соли, авокадо, крем-чиз и заправка."},
+  {name:"Стейк-салат",category:"Салаты",price:995,weight:"250 г",description:"Стейк три-тип, микс-салат, запечённый перец и крем-чиз."},
+
+  {name:"Суп-пюре из тыквы",category:"Супы",price:425,weight:"225 г",description:"С овощами и тостом из чиабатты с песто."},
+  {name:"Куриный бульон",category:"Супы",price:425,weight:"320 г",description:"С маккерони, овощами и куриными фрикадельками."},
+  {name:"Гамбо — луизианский суп",category:"Супы",price:695,weight:"350 г",description:"С курицей-гриль, креветками, колбасками, сельдереем и рисом."},
+  {name:"Том Ям",category:"Супы",price:795,weight:"440 г",description:"С морепродуктами и курицей, на пряном бульоне с кокосовым молоком."},
+
+  {name:"Сёрф-н-тёрф",category:"Горячее",price:1695,weight:"210 г",description:"Говяжья вырезка с эквадорскими креветками и спаржей."},
+  {name:"Томлёная телячья щека",category:"Горячее",price:895,weight:"340 г",description:"Кукурузная полента, мясной соус и вяленые томаты."},
+  {name:"Бифштекс из мраморной говядины",category:"Горячее",price:795,weight:"300 г",description:"С яйцом пашот, беби-картофелем и огурчиками пиклз."},
+  {name:"Филе цыплёнка",category:"Горячее",price:745,weight:"300 г",description:"Картофельное пюре с трюфельным маслом, грибной соус и брокколи."},
+  {name:"Краб Кейк",category:"Горячее",price:995,weight:"290 г",description:"Котлета из краба, лосося и креветок, ризотто из цукини."},
+
+  {name:"Спагетти с беконом",category:"Паста",price:645,weight:"300 г",description:"С пармезаном в сливочном соусе."},
+  {name:"Феттуччине с куриной грудкой",category:"Паста",price:795,weight:"290 г",description:"С белыми грибами в сливочном соусе."},
+  {name:"Маккерони с морепродуктами",category:"Паста",price:795,weight:"330 г",description:"В сливочно-томатном соусе."},
+
+  {name:"Шоколадный брауни",category:"Десерты",price:495,weight:"90 г",description:"С мягкой карамелью и орехами."},
+  {name:"Черёмуховый маффин",category:"Десерты",price:495,weight:"120 г",description:"С мягкой шоколадной начинкой и пломбиром."},
+  {name:"Карамельный чизкейк",category:"Десерты",price:545,weight:"115 г",description:"Нежный чизкейк с карамельным вкусом."},
+  {name:"Чизкейк Сан-Себастьян",category:"Десерты",price:595,weight:"110 г",description:"Фирменный десерт в стиле Сан-Себастьян."}
+];
+
+const menuGrid = document.getElementById("menuGrid");
+const searchInput = document.getElementById("searchInput");
+const noResults = document.getElementById("noResults");
+let activeCategory = "Все";
+
+function formatPrice(price) {
+  return typeof price === "number"
+    ? price.toLocaleString("ru-RU") + " ₽"
+    : price + " ₽";
+}
+
+function renderMenu() {
+  const search = searchInput.value.trim().toLowerCase();
+
+  const filtered = dishes.filter(dish => {
+    const matchesCategory =
+      activeCategory === "Все" || dish.category === activeCategory;
+
+    const matchesSearch =
+      (dish.name + " " + dish.description).toLowerCase().includes(search);
+
+    return matchesCategory && matchesSearch;
+  });
+
+  menuGrid.innerHTML = "";
+
+  filtered.forEach((dish, index) => {
+    const card = document.createElement("article");
+    card.className = "dish-card";
+    card.style.animationDelay = `${index * 0.025}s`;
+
+    card.innerHTML = `
+      <div class="dish-topline">
+        <span>${dish.category}</span>
+        <span>${dish.weight}</span>
+      </div>
+      <h3>${dish.name}</h3>
+      <p>${dish.description}</p>
+      <div class="dish-bottom">
+        <strong>${formatPrice(dish.price)}</strong>
+        <span class="dish-star">✦</span>
+      </div>
+    `;
+
+    menuGrid.appendChild(card);
+  });
+
+  noResults.style.display = filtered.length ? "none" : "block";
+}
+
+document.querySelectorAll(".category-button").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelector(".category-button.active")?.classList.remove("active");
+    button.classList.add("active");
+    activeCategory = button.dataset.category;
+    renderMenu();
+  });
+});
+
+searchInput.addEventListener("input", renderMenu);
+
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("open");
+  menuToggle.classList.toggle("open");
+});
+
+nav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuToggle.classList.remove("open");
+  });
+});
+
+renderMenu();
+</script>
+
+</body>
+</html>
